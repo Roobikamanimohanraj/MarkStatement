@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mark Statement</title>
+  </head>
+  <body>
+    <h2>Mark Statement</h2>
+  </body>
+  <script>
+    let mark1 = parseInt(prompt("Enter mark1:"));
+    let mark2 = parseInt(prompt("Enter mark2:"));
+    let mark3 = parseInt(prompt("Enter mark3:"));
+    let mark4 = parseInt(prompt("Enter mark4:"));
+    let mark5 = parseInt(prompt("Enter mark5:"));
+    let total = mark1 + mark2 + mark3 + mark4 + mark5;
+    document.write("Total marks is:" + total + "<br>");
+    let average = total / 5;
+    document.write("Average is:" + average + "<br>");
+    document.write("Result is:" + "<br>");
+    {
+      if (mark1 < 40) {
+        document.write(mark1 + " is Fail" + "<br>");
+      } else {
+        document.write(mark1 + " is Pass" + "<br>");
+      }
+      if (mark2 < 40) {
+        document.write(mark2 + " is Fail" + "<br>");
+      } else {
+        document.write(mark2 + " is Pass" + "<br>");
+      }
+      if (mark3 < 40) {
+        document.write(mark3 + " is Fail" + "<br>");
+      } else {
+        document.write(mark3 + " is Pass" + "<br>");
+      }
+      if (mark4 < 40) {
+        document.write(mark4 + " is Fail" + "<br>");
+      } else {
+        document.write(mark4 + " is Pass" + "<br>");
+      }
+      if (mark5 < 40) {
+        document.write(mark5 + " is Fail" + "<br>");
+      } else {
+        document.write(mark5 + " is Pass" + "<br>");
+      }
+    }
+    if (average > 80) {
+      document.write("Distinction");
+    } else if (average > 75) {
+      document.write("First class");
+    } else if (average > 50) {
+      document.write("second class");
+    } else {
+      document.write("Third class");
+    }
+  </script>
+</html>
